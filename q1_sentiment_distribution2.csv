@@ -1,0 +1,4 @@
+Label,Star_Based,VADER,TextBlob
+Positive,78.1,88.2,83.4
+Neutral,7.5,2.0,9.5
+Negative,14.4,9.8,7.0

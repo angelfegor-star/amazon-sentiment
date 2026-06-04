@@ -1,0 +1,7 @@
+vader_label,tb_label,count
+Positive,Neutral,36890
+Negative,Positive,19733
+Positive,Negative,15387
+Negative,Neutral,13737
+Neutral,Positive,5417
+Neutral,Negative,2385
